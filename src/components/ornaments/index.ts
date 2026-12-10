@@ -1,0 +1,14 @@
+export { default as KoshkarMuyuz } from './KoshkarMuyuz';
+export { default as RamHead } from './RamHead';
+export { default as DeerAntlers } from './DeerAntlers';
+export { default as MooseAntlers } from './MooseAntlers';
+export { default as Turtle } from './Turtle';
+export { default as KyrgyzSunIcon } from './KyrgyzSunIcon';
+export { default as Tunduk } from './Tunduk';
+export { default as Tumar } from './Tumar';
+export { default as ShyrdakTile } from './ShyrdakTile';
+export { default as KyrgyzBorder } from './KyrgyzBorder';
+export { default as OrnamentBorder } from './OrnamentBorder';
+export { default as OrnamentDivider } from './OrnamentDivider';
+export { default as CornerOrnament } from './CornerOrnament';
+export type { OrnamentProps } from './types';
